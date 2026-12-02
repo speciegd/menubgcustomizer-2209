@@ -1,0 +1,95 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091",
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.4.0",
+	"id": "community.main_menu_bg_customizer-2209",
+	"name": "menuBG customizer (2.2091 port)",
+	"developers": ["jojo989"],
+	"description": "Adds a photo to menus gg. Unofficial rewrite for GD 2.2091.",
+	"tags": ["customization", "interface"],
+	"dependencies": {
+		"geode.node-ids": {
+			"version": ">=v1.24.1",
+			"importance": "required"
+		},
+		"prevter.imageplus": {
+			"version": ">=v1.2.2",
+			"importance": "required"
+		}
+	},
+	"settings": {
+		"removeGDLogo": {
+			"name": "Disable GD Logo",
+			"description": "Removes the GD Logo in the main menu.",
+			"type": "bool",
+			"default": false
+		},
+		"creatorLayer": {
+			"name": "Creator Layer",
+			"description": "Enables your BG in the Creator Layer.",
+			"type": "bool",
+			"default": false
+		},
+		"levelInfoLayer": {
+			"name": "Level Info Layer",
+			"description": "Enables your BG in Level Info Layer.",
+			"type": "bool",
+			"default": false
+		},
+		"editLevelLayer": {
+			"name": "Edit Level Layer",
+			"description": "Enables your BG in Edit Level Layer.",
+			"type": "bool",
+			"default": false
+		},
+		"levelBrowserLayer": {
+			"name": "Level Browser Layer",
+			"description": "Enables your BG in Level Browser Layer.",
+			"type": "bool",
+			"default": false
+		},
+		"levelSearchLayer": {
+			"name": "Level Search Layer",
+			"description": "Enables your BG in Level Search Layer.",
+			"type": "bool",
+			"default": false
+		},
+		"opacity": {
+			"name": "Set BG Opacity",
+			"description": "The lower the value, the less visible it is.",
+			"type": "int",
+			"default": 255,
+			"min": 0,
+			"max": 255,
+			"control": {
+				"big-arrows": true,
+				"arrows": true,
+				"input": true,
+				"slider": true,
+				"slider-step": 1,
+				"arrow-step": 1,
+				"big-arrow-step": 5
+			}
+		},
+		"background-file": {
+			"type": "file",
+			"name": "Background image",
+			"description": "The image used as the background (png, jpg, gif, webp, jxl - extra formats come from ImagePlus).",
+			"default": "",
+			"control": {
+				"dialog": "open",
+				"filters": [
+					{
+						"files": ["*.png", "*.jpg", "*.jpeg", "*.gif", "*.webp", "*.jxl"],
+						"description": "The background image file"
+					}
+				]
+			}
+		}
+	}
+}
